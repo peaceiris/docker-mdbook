@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-ARG BASE_IMAGE=alpine:3.24.4
+ARG BASE_IMAGE=alpine:3.25.0
 
 FROM rust:1.100.1-slim-bookworm AS builder
 
